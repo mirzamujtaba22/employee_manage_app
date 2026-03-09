@@ -1,0 +1,70 @@
+        .parent{
+            font-family: 'Poppins', sans-serif;
+            height:100vh;
+            background: linear-gradient(120deg,#4e73df,#1cc88a);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            overflow:hidden;
+        }
+
+        .login-card{
+            width:350px;
+            border-radius:20px;
+            padding:30px;
+            background:white;
+            box-shadow:0 20px 40px rgba(0,0,0,0.2);
+            animation:fadeIn 1s ease;
+        }
+
+        .login-card h3{
+            font-weight:600;
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        .form-control{
+            border-radius:10px;
+            transition:0.3s;
+        }
+
+        .form-control:focus{
+            box-shadow:0 0 10px rgba(78,115,223,0.5);
+            transform:scale(1.02);
+        }
+
+        .btn-login{
+            border-radius:10px;
+            background:#4e73df;
+            transition:0.3s;
+        }
+
+        .btn-login:hover{
+            background:#224abe;
+            transform:translateY(-2px);
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .logo{
+            font-size:40px;
+            text-align:center;
+            margin-bottom:10px;
+            animation:bounce 2s infinite;
+        }
+
+        @keyframes fadeIn{
+            from{opacity:0; transform:translateY(40px);}
+            to{opacity:1; transform:translateY(0);}
+        }
+
+        @keyframes bounce{
+            0%,100%{transform:translateY(0);}
+            50%{transform:translateY(-10px);}
+        }
+
+        .footer-text{
+            text-align:center;
+            font-size:13px;
+            margin-top:15px;
+            color:gray;
+        }

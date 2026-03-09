@@ -1,0 +1,33 @@
+<div class="d-flex">
+  <!-- Sidebar -->
+  <nav [class.collapsed]="isCollapsed" id="sidebar">
+    <div class="sidebar-header d-flex justify-content-between align-items-center">
+      <i class="fa-solid fa-user-gear"></i> Admin Panel
+    </div>
+    <ul class="components">
+      <li>
+        <a routerLink="/dashboard" routerLinkActive="active"><i class="fa-solid fa-house"></i> Dashboard</a>
+      </li>
+      <li>
+        <a routerLink="/employee-list" routerLinkActive="active"><i class="fa-solid fa-user"></i> Employees</a>
+      </li>
+      <li>
+        <a routerLink="/department" routerLinkActive="active"><i class="fa-solid fa-building"></i> Departments</a>
+      </li>
+      <li>
+        <a routerLink="/designation" routerLinkActive="active"><i class="fa-solid fa-clipboard-list"></i> Designations</a>
+      </li>
+      <li>
+        <a routerLink="/logout"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Content -->
+  <div id="content" [class.expanded]="isCollapsed">
+    <button type="button" class="d-flex justify-content-between align-items-center" (click)="toggleSidebar()">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <router-outlet></router-outlet>
+  </div>
+</div>
